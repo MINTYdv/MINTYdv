@@ -2,6 +2,7 @@
 
 **Software Engineering Student @ IMT Nord Europe**  
 Backend Engineer · Cloud · AI
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lenny-murte/)
 
 I build backend systems, APIs, and cloud-native applications, with a focus on reliable and maintainable software.
 
@@ -24,7 +25,3 @@ Docker · AWS · Linux · CI/CD · Prometheus · Grafana
 
 **AI / ML**  
 Machine Learning · LLMs · AI Agents
-
-### Links
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lenny-murte/)
