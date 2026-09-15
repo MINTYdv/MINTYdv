@@ -1,28 +1,18 @@
-# Hi, I'm Lenny Murte
+# Lenny Murte
 
-**Software Engineering Student @ IMT Nord Europe**  
-Backend Engineer · Cloud · AI
+CS engineering student @ **IMT Nord Europe** (graduating 2028) · Software Engineering Intern @ **Airbus Defence and Space**
+I build systems that are observable, automated and reliable.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lenny-murte/)
 
-I build backend systems, APIs, and cloud-native applications, with a focus on reliable and maintainable software.
+### What I've built
+- **Airbus Defence and Space**: monitoring & alerting stack (Prometheus, Grafana, Alertmanager, Statuspage), distributed Python services (Celery, Redis), 40+ automated E2E test suites, ~3h/engineer/day saved.
+- **[am-statuspage-bridge](https://github.com/MINTYdv/am-statuspage-bridge)**: open-source Alertmanager → Statuspage incident automation (grouping, auto-resolution, reconciliation, persistent state).
+- **Freelance (2020-2023)**: Java backends for game server networks up to 4,000 DAU, 30+ client projects, Docker/Redis deployment automation.
 
-### Currently
+### Stack
+**Languages** Python · Java · TypeScript · C/C++ · SQL · Bash
+**Infra & reliability** Linux · Docker · CI/CD · Prometheus · Grafana · Alertmanager · Nginx
+**Backend** FastAPI · REST APIs · Celery · Redis · PostgreSQL/MySQL
 
-- Studying Software Engineering at **IMT Nord Europe**
-- Software Engineer Intern at **Airbus Defence and Space**
-- Building projects around **backend engineering, cloud infrastructure, observability, and AI**
-
-### Tech Stack
-
-**Languages**  
-Python · Java · TypeScript · JavaScript · C++ · SQL
-
-**Backend & Data**  
-FastAPI · Node.js · REST APIs · PostgreSQL · MySQL · Redis
-
-**Cloud & Infrastructure**  
-Docker · AWS · Linux · CI/CD · Prometheus · Grafana
-
-**AI / ML**  
-Machine Learning · LLMs · AI Agents
+Looking for a **SWE / SRE internship, Summer 2027**.
