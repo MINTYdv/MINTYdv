@@ -45,9 +45,8 @@ I'm a software engineering student focused on backend systems, cloud infrastruct
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| [**ai-agent-fuelgauge**](https://github.com/MINTYdv/ai-agent-fuelgauge) | Forecasts when an AI agent will run out of budget or context, then suggests what to do, with human approval. Training project for the Mistral Vibe hackathon. | Python · Timestral · ClickHouse · Langfuse · Streamlit |
 | [**Pagedrop**](https://github.com/MINTYdv/Pagedrop) | A tiny macOS menu bar app to export, trim, reorder and annotate PDFs. | Swift |
 | [**LateCheckIn**](https://github.com/MINTYdv/LateCheckIn) | Real-time flight tracking dashboard with API integration, caching and interactive 3D flight visualization. | FastAPI · React · TypeScript · SQLite |
 | [**am-statuspage-bridge**](https://github.com/MINTYdv/am-statuspage-bridge) | Synchronizes Prometheus AlertManager alerts with Atlassian Statuspage incidents: grouping, auto-resolution and dynamic status updates. | Python |
 | [**MINTPunishments**](https://github.com/MINTYdv/MINTPunishments) | Moderation system with MySQL persistence: temporary bans, mutes, blacklists, kicks and punishment history. | Java · MySQL |
-| [**MINTDuels**](https://github.com/MINTYdv/MINTDuels) | Duels and arena combat system, built for a commissioned trial at DevRoom. | Java |
-| [**old-portfolio**](https://github.com/MINTYdv/old-portfolio) | Personal portfolio with a Gemini Flash powered assistant that answers questions about me. | TypeScript |
