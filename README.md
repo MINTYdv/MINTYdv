@@ -19,7 +19,7 @@ Paris, France
 ## Latest
 
 <a href="https://github.com/ahead-of-time-2026/misstram-ai">
-  <img src="https://raw.githubusercontent.com/ahead-of-time-2026/misstram-ai/main/docs/readme/banner.png" alt="MissTram, 2nd place at the Ahead of Time hackathon final by Mistral AI and ClickHouse" width="100%" />
+  <img src="assets/misstram-banner.png" alt="MissTram, 2nd place at the Ahead of Time hackathon final by Mistral AI and ClickHouse" width="100%" />
 </a>
 
 **2nd place out of 50 teams** at the *Ahead of Time* hackathon final by Mistral AI × ClickHouse (Paris, December 2026), with €2,000 in Mistral AI credits and €1,400 in ClickHouse credits.
