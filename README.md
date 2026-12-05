@@ -16,12 +16,22 @@ Paris, France
 
 ---
 
+## Latest
+
+<a href="https://github.com/ahead-of-time-2026/misstram-ai">
+  <img src="https://raw.githubusercontent.com/ahead-of-time-2026/misstram-ai/main/docs/readme/banner.png" alt="MissTram, 2nd place at the Ahead of Time hackathon final by Mistral AI and ClickHouse" width="100%" />
+</a>
+
+**2nd place out of 50 teams** at the *Ahead of Time* hackathon final by Mistral AI × ClickHouse (Paris, December 2026), with €2,000 in Mistral AI credits and €1,400 in ClickHouse credits.
+[**MissTram**](https://github.com/ahead-of-time-2026/misstram-ai) forecasts how crowded every Paris metro and RER station will be, routes travelers around the crowd and drafts actions for operators that a human approves. I built the agent orchestration, the API and the human-in-the-loop sandbox.
+
 ## About
 
 I'm a software engineering student focused on backend systems, cloud infrastructure and applied AI. I like building tools that solve a concrete problem, from observability integrations to real-time dashboards and native desktop apps.
 
 > **Fun fact:** I learned to code by writing Minecraft plugins. Half of my GitHub is still Java servers, duels and moderation tools, and yes, I once spent a whole weekend hunting an item duplication bug that turned out to be a single missing line.
 
+- 2nd place at the Mistral AI × ClickHouse hackathon with [MissTram](https://github.com/ahead-of-time-2026/misstram-ai)
 - Currently building native macOS tooling and applied AI products
 - Strongest in **Python**, comfortable in **Java** and **TypeScript**
 - Looking for a software engineering internship starting spring 2027
@@ -35,6 +45,7 @@ I'm a software engineering student focused on backend systems, cloud infrastruct
   <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" height="28" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="28" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="28" />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" height="28" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" height="28" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="28" />
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" height="28" />
@@ -45,6 +56,7 @@ I'm a software engineering student focused on backend systems, cloud infrastruct
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| [**MissTram**](https://github.com/ahead-of-time-2026/misstram-ai) | **2nd place / 50 teams, Mistral AI × ClickHouse hackathon.** Forecasts crowding at every Paris metro and RER station, with agents that draft routes and operator actions for a human to approve. | Python · Mistral · Timestral · ClickHouse · Langfuse · FastAPI |
 | [**ai-agent-fuelgauge**](https://github.com/MINTYdv/ai-agent-fuelgauge) | Forecasts when an AI agent will run out of budget or context, then suggests what to do, with human approval. Training project for the Mistral Vibe hackathon. | Python · Timestral · ClickHouse · Langfuse · Streamlit |
 | [**Pagedrop**](https://github.com/MINTYdv/Pagedrop) | A tiny macOS menu bar app to export, trim, reorder and annotate PDFs. | Swift |
 | [**LateCheckIn**](https://github.com/MINTYdv/LateCheckIn) | Real-time flight tracking dashboard with API integration, caching and interactive 3D flight visualization. | FastAPI · React · TypeScript · SQLite |
