@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-hero.png" alt="Hi, I'm Lenny Murte. Software engineering student, Backend, Cloud and AI. Paris, France." width="100%" />
+<img src="assets/banner-hero.png" alt="Lenny Murte. Software engineering student, Backend, Cloud and AI. Open to a SWE / SRE internship from April 2027. Paris, France." width="100%" />
 
 <img src="https://komarev.com/ghpvc/?username=MINTYdv&style=for-the-badge&color=111827&label=PROFILE+VIEWS" height="28" />
 
