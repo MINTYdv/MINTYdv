@@ -1,10 +1,6 @@
 <div align="center">
 
-# Hi, I'm Lenny 👋
-
-**Software Engineering student · Backend · Cloud & AI**
-
-Paris, France
+<img src="assets/banner-hero.png" alt="Hi, I'm Lenny Murte. Software engineering student, Backend, Cloud and AI. Paris, France." width="100%" />
 
 <img src="https://komarev.com/ghpvc/?username=MINTYdv&style=for-the-badge&color=111827&label=PROFILE+VIEWS" height="28" />
 
@@ -14,9 +10,10 @@ Paris, France
 
 </div>
 
----
-
-## Latest
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-latest-dark.png" />
+  <img src="assets/section-latest-light.png" alt="Latest" width="100%" />
+</picture>
 
 <a href="https://github.com/ahead-of-time-2026/misstram-ai">
   <img src="assets/misstram-banner.png" alt="MissTram, 2nd place at the Ahead of Time hackathon final by Mistral AI and ClickHouse" width="100%" />
@@ -25,7 +22,10 @@ Paris, France
 **2nd place out of 50 teams** at the *Ahead of Time* hackathon final by Mistral AI × ClickHouse (Paris, December 2026), with €2,000 in Mistral AI credits and €1,400 in ClickHouse credits.
 [**MissTram**](https://github.com/ahead-of-time-2026/misstram-ai) forecasts how crowded every Paris metro and RER station will be, routes travelers around the crowd and drafts actions for operators that a human approves. I built the agent orchestration, the API and the human-in-the-loop sandbox.
 
-## About
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.png" />
+  <img src="assets/section-about-light.png" alt="About" width="100%" />
+</picture>
 
 I'm a software engineering student focused on backend systems, cloud infrastructure and applied AI. I like building tools that solve a concrete problem, from observability integrations to real-time dashboards and native desktop apps.
 
@@ -36,7 +36,10 @@ I'm a software engineering student focused on backend systems, cloud infrastruct
 - Strongest in **Python**, comfortable in **Java** and **TypeScript**
 - Looking for a software engineering internship starting spring 2027
 
-## Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.png" />
+  <img src="assets/section-stack-light.png" alt="Tech Stack" width="100%" />
+</picture>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="28" />
@@ -52,7 +55,10 @@ I'm a software engineering student focused on backend systems, cloud infrastruct
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="28" />
 </p>
 
-## Featured Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-projects-dark.png" />
+  <img src="assets/section-projects-light.png" alt="Featured Projects" width="100%" />
+</picture>
 
 | Project | Description | Stack |
 | --- | --- | --- |
