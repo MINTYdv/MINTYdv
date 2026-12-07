@@ -6,7 +6,7 @@
 
 <a href="mailto:lennymurte9@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" /></a>
 <a href="https://www.linkedin.com/in/lenny-murte"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="30" /></a>
-<a href="https://lennymurte.com"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=safari&logoColor=white" height="30" /></a>
+<a href="https://murte.dev"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=safari&logoColor=white" height="30" /></a>
 
 </div>
 
